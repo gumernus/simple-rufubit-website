@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="cs">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rufubit — Reklamní grafika, která přivádí zákazníky</title>
+  <meta name="description"
+    content="Chcete, aby vaše firma měla víc zákazníků? Vytvoříme vám grafiku a příspěvky na sociální sítě, které přitahují pozornost a prodávají. Napište nám na info@rufubit.cz.">
+  <meta name="keywords"
+    content="reklamní grafika, grafika pro firmy, facebook příspěvky, instagram reklama, více zákazníků, firemní propagace, grafické studio brno, břeclav, hodonín">
+  <meta name="author" content="Rufubit">
+  <link rel="canonical" href="https://rufubit.cz/">
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Rufubit">
+  <meta property="og:title" content="Rufubit — Reklamní grafika, která přivádí zákazníky">
+  <meta property="og:description"
+    content="Pomáháme malým firmám růst pomocí grafiky, která zaujme a prodává. Napište nám na info@rufubit.cz.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/images/og-rufubit.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/images/logo.svg" alt="Rufubit logo" width="56" height="56">
+        <div class="brand-info">
+          <h1>Rufubit</h1>
+          <p class="tagline">Grafické studio — Brno • Břeclav • Hodonín • Online</p>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Hlavní navigace">
+        <ul>
+          <li><a href="#sluzby">Co děláme</a></li>
+          <li><a href="#ukazky">Ukázky</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-ctas">
+        <a class="btn-primary" href="mailto:info@rufubit.cz?subject=Zájem%20o%20grafiku">Napište nám</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">🎯 Reklamní grafika • Facebook a Instagram • Firemní příspěvky</p>
+          <h2 id="hero-title">Pomůžeme vám získat víc zákazníků pomocí grafiky, která prodává.</h2>
+          <p class="lead">Vytvoříme příspěvky a reklamy, které vypadají dobře, přitahují pozornost a skutečně zvyšují zájem zákazníků.
+            Ideální pro malé provozovny, salony, kavárny i e-shopy.</p>
+
+          <form id="lead" class="lead-form" action="/api/lead" method="post" autocomplete="on">
+            <label for="lead-email" class="sr-only">Váš email</label>
+            <div class="lead-row">
+              <input id="lead-email" name="email" type="email" placeholder="Váš email (pro nezávaznou nabídku)"
+                required inputmode="email" aria-label="Váš email">
+              <button type="submit" class="btn-primary large">Získat nabídku</button>
+            </div>
+            <p class="privacy">Ozveme se do 1–2 dnů. Žádný spam. <a href="/privacy">Zásady ochrany údajů</a></p>
+          </form>
+
+          <div class="hero-meta">
+            <a class="mailto" href="mailto:info@rufubit.cz">info@rufubit.cz</a>
+            <span class="dot" aria-hidden="true">•</span>
+            <span>Pracujeme pro firmy z celého Česka</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img src="/images/hero-social.jpg" alt="Ukázka reklamní grafiky Rufubit" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="sluzby" class="section container">
+      <h2>Co pro vás uděláme</h2>
+      <p class="muted">Pomáháme firmám, které chtějí, aby si jich lidé všimli a začali nakupovat.</p>
+      <div class="services-grid">
+        <article class="service">
+          <h3>Příspěvky na sociální sítě</h3>
+          <p>Navrhneme sadu obrázků a krátkých textů — hotové k publikaci, aby přitáhly pozornost a přivedly zákazníky.</p>
+        </article>
+        <article class="service">
+          <h3>Reklamy a bannery</h3>
+          <p>Grafika do reklam, která lidi zaujme a přiměje je kliknout nebo zavolat.</p>
+        </article>
+        <article class="service">
+          <h3>Grafika pro tisk</h3>
+          <p>Letáky, plakáty, vizitky a výlohy — všechno, co pomůže být vidět i offline.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ukazky" class="section container">
+      <h2>Ukázky prací</h2>
+      <p class="muted">Děláme to tak, aby vizuál vypadal profesionálně a přitahoval zákazníky.</p>
+      <div class="projects-carousel" role="list">
+        <article class="project" role="listitem">
+          <img src="/images/proj-1.jpg" alt="Příspěvky pro kavárnu" loading="lazy">
+          <h3>Kavárna — příspěvky na Instagram</h3>
+        </article>
+        <article class="project" role="listitem">
+          <img src="/images/proj-2.jpg" alt="Reklama pro detailingovou službu" loading="lazy">
+          <h3>Autoslužba — reklama na Facebooku</h3>
+        </article>
+        <article class="project" role="listitem">
+          <img src="/images/proj-3.jpg" alt="Grafika pro lokální značku" loading="lazy">
+          <h3>Rodinná firma — sjednocení vizuálu</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section container contact-section" aria-labelledby="kontakt-nadpis">
+      <h2 id="kontakt-nadpis">Napište nám</h2>
+      <p class="muted">Stačí napsat, co potřebujete — ozveme se s jasnou nabídkou a cenou.</p>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form" autocomplete="on">
+        <label for="name">Jméno</label>
+        <input id="name" name="name" required placeholder="Vaše jméno">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="email@domena.cz">
+
+        <label for="what">Co chcete vytvořit?</label>
+        <select id="what" name="what" aria-label="Co chcete vytvořit">
+            <option value="Příspěvky na sociální sítě">Příspěvky na sociální sítě</option>
+            <option value="Reklamní bannery / online reklama">Reklamní bannery / online reklama</option>
+            <option value="Letáky / plakáty / vizitky">Letáky / plakáty / vizitky</option>
+            <option value="Jiné — popište v poli níže">Jiné — popište v poli níže</option>
+        </select>
+
+        <label for="message">Krátký popis (stačí věta)</label>
+        <textarea id="message" name="message" rows="6"
+            placeholder="Napište třeba: potřebuji 6 příspěvků měsíčně + 1 reklamní banner"></textarea>
+
+        <button type="submit" class="btn-primary large">Získat nabídku</button>
+        </form>
+
+
+        <aside class="contact-info">
+          <div class="card">
+            <h4>Jak to probíhá</h4>
+            <ol>
+              <li>Napište co potřebujete (stačí jedna věta).</li>
+              <li>My připravíme návrh a cenu.</li>
+              <li>Po schválení připravíme finální grafiku.</li>
+            </ol>
+          </div>
+
+          <div class="card local">
+            <h4>Email</h4>
+            <p><a href="mailto:info@rufubit.cz">info@rufubit.cz</a></p>
+            <p class="small muted">Pracujeme online i lokálně — Brno, Břeclav, Hodonín</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h3>Rufubit</h3>
+        <p>Tvoříme reklamní grafiku, která pomáhá firmám získat nové zákazníky.</p>
+        <p class="small">© Rufubit — všechna práva vyhrazena</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#ukazky">Ukázky</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h4>Email</h4>
+        <p><a href="mailto:info@rufubit.cz">info@rufubit.cz</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessibility helper -->
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</body>
+
+</html>
+
+<script>
+const webhookURL = "https://discord.com/api/webhooks/1425443549268148255/nVe-bQbkhZTTuYlqT_p97bFromXZ-bp9xXtYwVoiL_dO41_0meuWied5v-2Dii2Bti2B";
+
+// Funkce pro odeslání webhooku
+async function sendToDiscord(payload) {
+  try {
+    const res = await fetch(webhookURL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    if(res.ok){
+      alert("Formulář byl úspěšně odeslán! Ozveme se co nejdříve.");
+      return true;
+    } else {
+      alert("Chyba při odesílání formuláře. Zkuste to prosím znovu.");
+      console.error("Chyba webhooku:", res.status, res.statusText);
+      return false;
+    }
+  } catch(err) {
+    alert("Chyba při odesílání formuláře.");
+    console.error(err);
+    return false;
+  }
+}
+
+// Hero form
+const heroForm = document.getElementById('lead');
+if(heroForm){
+  heroForm.addEventListener('submit', async function(e){
+    e.preventDefault();
+    const email = document.getElementById('lead-email').value.trim();
+    if(!email) return alert("Zadejte prosím email.");
+
+    const payload = {
+      embeds: [
+        {
+          title: "📬 Nový lead z hero formuláře",
+          color: 0x00ff99,
+          fields: [
+            { name: "Email", value: email }
+          ],
+          footer: { text: "Rufubit — Grafické studio" },
+          timestamp: new Date()
+        }
+      ]
+    };
+
+    const success = await sendToDiscord(payload);
+    if(success) this.reset();
+  });
+}
+
+// Kontakt form
+const contactForm = document.getElementById('contact-form');
+if(contactForm){
+  contactForm.addEventListener('submit', async function(e){
+    e.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const what = document.getElementById('what').value;
+    const message = document.getElementById('message').value.trim();
+
+    if(!name || !email) return alert("Vyplňte prosím jméno a email.");
+
+    const payload = {
+      embeds: [
+        {
+          title: "📬 Nový lead z kontaktního formuláře",
+          color: 0x00ff99,
+          fields: [
+            { name: "Jméno", value: name },
+            { name: "Email", value: email },
+            { name: "Co chtějí", value: what },
+            { name: "Popis", value: message || "-" }
+          ],
+          footer: { text: "Rufubit — Grafické studio" },
+          timestamp: new Date()
+        }
+      ]
+    };
+
+    const success = await sendToDiscord(payload);
+    if(success) this.reset();
+  });
+}
+</script>
+
